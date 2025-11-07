@@ -1,0 +1,41 @@
+.calltoaction {
+  height: 100vh;
+  background-color: #2f1893;
+  background-image: url("../assets/Background\ \(1\).jpg");
+  background-blend-mode: hard-light;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-direction: column;
+}
+.cta-button {
+  background-color: #25dac5;
+  border-radius: 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+.calltoaction h1 {
+  font-size: 3em;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height:0.1em;
+}
+.calltoaction p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  text-align: center;
+  max-width: 600px;
+}
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+.play-button {
+  background-color: red;
+  border-radius: 50%; /*30px*/
+  cursor: pointer;
+}

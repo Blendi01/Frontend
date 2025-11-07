@@ -1,0 +1,120 @@
+.pricingtable {
+  height: 100vh;
+  background-color: #2f1893;
+  background-image: url("../assets/Mask (8).jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: hard-light;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-height: 1130px;
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.pricing-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.pricing-header p {
+  font-size: 16px;
+  color: #cfcde8;
+  max-width: 500px;
+  margin: 0 auto 60px;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 40px 30px;
+  width: 270px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #fff;
+}
+
+.card.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.value {
+  font-size: 40px;
+  font-weight: 700;
+  margin-right: 5px;
+}
+
+.currency {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  text-align: left;
+  width: 100%;
+  color: #b3aee4;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.btn {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  border-radius: 25px;
+  padding: 10px 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: white;
+  color: #2f1893;
+}
+
+.btn.pink {
+  background-color: #ea2760;
+  border: none;
+}
+
+.btn.pink:hover {
+  background-color: #ff4081;
+}

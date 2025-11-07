@@ -1,0 +1,43 @@
+.home {
+  height: 100vh;
+  background-color: #2f1893;
+  background-image: url("../assets/Image.jpg");
+  background-blend-mode: hard-light;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-direction: column;
+}
+.home-content p {
+  max-width: 568px;
+  text-align: center;
+}
+.navbar {
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 55px;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar li {
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.3s;
+}

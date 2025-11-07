@@ -1,0 +1,46 @@
+.team {
+  height: 100vh;
+  background-color: #2f1893; /*#1E0E62*/
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  /*align-items: center;
+  justify-content: center;*/
+  color: white;
+  flex-direction: column;
+  max-height: 800px;
+  padding-bottom: 40px;
+}
+.team-header {
+  text-align: left;
+  max-width: 500px;
+  margin-left: 60px;
+  margin-top: 10px;
+}
+.team-members {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /*justify-content: center;*/
+  align-items: center;
+  gap: 50px;
+  /*margin-top: 20px;*/
+  text-align: center;
+  width: 526px;
+}
+.member h4 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 400;
+}
+.member p {
+  font-size: 14px;
+  color: #d1d1d1;
+  margin-bottom: 10px;
+}
+.socials {
+  display: flex;
+  justify-content: row;
+  align-items: center;
+  justify-content: space-evenly;
+  cursor: pointer;
+}

@@ -1,0 +1,19 @@
+import React from 'react'
+import "./Content.css";
+
+const Content = () => {
+  return (
+    <div className="content">
+        <h4>Free Sample</h4>
+      <h1>Powerful Generator and Free<br/> Figma Sources</h1>
+      <p>
+        Startup Framework contains components and complex blocks which can easily be 
+        integrated into almost any design. 
+        All of the components are made in the same style, and 
+        can easily be integrated into projects, allowing you to create hundreds of solutions. 
+      </p>
+    </div>
+  )
+}
+
+export default Content

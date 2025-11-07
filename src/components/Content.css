@@ -1,0 +1,23 @@
+.content {
+  height: 100vh; 
+  background-color: #2f1893;
+  background-image:url('../assets/Image\ \(1\).jpg');
+  background-blend-mode: hard-light;
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-direction: column;
+  max-height: 540px;
+}
+.content h1 {
+    font-size: 45px;
+    text-align: center;
+}
+.content p {
+    max-width: 700px;
+    text-align: center;
+}
